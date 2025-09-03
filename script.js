@@ -1,7 +1,7 @@
 // ======================
 // Password Protection
 // ======================
-const correctPassword = "1";
+const correctPassword = "es2025Nad";
 const loginBtn = document.getElementById("login-btn");
 
 loginBtn.addEventListener("click", () => {
@@ -154,3 +154,4 @@ document.querySelectorAll(".plus-btn").forEach(btn => {
         updateDashboard();
     });
 });
+
