@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Esnad Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Chart.js CDN -->
+    <style>
+        /* Small button styling */
+        .edit-btn {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            cursor: pointer;
+            font-size: 18px;
+            margin-left: 10px;
+        }
+
+        .card {
+            position: relative;
+            display: inline-block;
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            background: white;
+            margin: 10px;
+        }
+
+        .chart-container {
+            width: 400px;
+            margin: 30px auto;
+        }
+    </style>
+</head>
+<body class="light">
+
+        <!-- Password Overlay -->
+        <div id="password-overlay">
+            <div class="login-box">
+                <h2>Enter Password</h2>
+                <input type="password" id="password-input" placeholder="Password">
+                <button id="login-btn">Login</button>
+                <p id="error-message" style="color:red; display:none;">Incorrect Password</p>
+            </div>
+        </div>
+
+    <nav>
+        <h1>Esnad Dashboard</h1>
+        <button id="toggle-theme">Dark Mode</button>
+    </nav>
+    
+    <div class="container">
+        <div class="card">
+            <h2 id="money-earned">$0</h2>
+            <p>Money Earned</p>
+        </div>
+        <div class="card">
+            <h2 id="completed-projects">0</h2>
+            <p>Books</p>
+            <button class="plus-btn" data-key="books">+</button>
+        </div>
+        <div class="card">
+            <h2 id="total-clients">0</h2>
+            <p>Active Users</p>
+            <button class="plus-btn" data-key="users">+</button>
+        </div>
+    </div>
+    
+    <div class="summary-section">
+        <div class="chart-container">
+            <div class="chart-box">
+                <h3>Last Month</h3>
+                <canvas id="monthChart"></canvas>
+                <button class="edit-chart" data-chart="month">Edit Month Chart</button>
+            </div>
+            <div class="chart-box">
+                <h3>All Time</h3>
+                <canvas id="allTimeChart"></canvas>
+                <button class="edit-chart" data-chart="allTime">Edit All Time Chart</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    
+    
+    
+
+    <div class="workers-section">
+        <h2>Our Workers</h2>
+        <div class="workers-container">
+            <div class="worker-card">
+                <img src="worker.png" alt="Worker 1" class="worker-image">
+                <h3>Adam Abed</h3>
+                <p>Salary: 40%</p>
+                <p>10% from the website adds</p>
+                <h4>Jobs:</h4>
+                <ul class="worker-jobs">
+                    <li>CEO</li>
+                    <li>HR Manager</li>
+                    <li>IT Manager</li>
+                </ul>
+            </div>
+            <div class="worker-card">
+                <img src="worker2.jpg" alt="Worker 2" class="worker-image">
+                <h3>Yousef Farag</h3>
+                <p>Salary: 15%</p>
+                <h4>Jobs:</h4>
+                <ul class="worker-jobs">
+                    <li>Business Idea</li>
+                    <li>Comics Creator</li>
+                </ul>
+            </div>
+            <div class="worker-card">
+                <img src="worker5.jpg" alt="Worker 3" class="worker-image">
+                <h3>Omar farag</h3>
+                <p>Salary: 14%</p>
+                <p>10% from the social media</p>
+                <h4>Jobs:</h4>
+                <ul class="worker-jobs">
+                    <li>Books Collector</li>
+                    <li>Social Media Manager</li>
+                </ul>
+            </div>
+            <div class="worker-card">
+                <img src="worker5.jpg" alt="Worker 4" class="worker-image">
+                <h3>Eyad Ahmed</h3>
+                <p>Salary: 14%</p>
+                <p>40% From the social media</p>
+                <h4>Jobs:</h4>
+                <ul class="worker-jobs">
+                    <li>Marketing Manager</li>
+                    <li>Social Media Manager</li>
+                </ul>
+            </div>
+            <div class="worker-card">
+                <img src="worker5.jpg" alt="Worker 5" class="worker-image">
+                <h3>Aser Abed</h3>
+                <p>Salary: 7%</p>
+                <h4>Jobs:</h4>
+                <ul class="worker-jobs">
+                    <li>Books Manager</li>
+                </ul>
+            </div>
+            <div class="worker-card">
+                <img src="worker5.jpg" alt="Capital" class="worker-image">
+                <h3>Capital</h3>
+                <p>10%</p>
+                <p>20% from the social media</p>
+            </div>
+        </div>
+
+        <h2 style="color: red;">Note: The remaining of the social media and the website adds will be distributed to each person according to his percentage.
+        </h2>
+    </div>    
+
+    <script src="script.js"></script>
+</body>
+</html>
